@@ -13,6 +13,7 @@ A portfolio of practical electrical engineering projects, installation assessmen
 | ID | Project | Category | Status |
 | --- | --- | --- | --- |
 | ELP-001 | [Electrical Installation Assessment & Modernisation](projects/ELP-001-installation-assessment/README.md) | Installation assessment / technical advice | Ongoing — preliminary documentation and review |
+| ELP-002 | [Residential Energy Consumption Analysis](projects/ELP-002-energy-analysis/README.md) | Energy analysis / technical advice | Preliminary assessment — further measurements proposed |
 
 ## Publication policy
 
